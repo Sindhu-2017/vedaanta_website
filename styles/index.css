@@ -1,0 +1,545 @@
+*{
+    font-family: 'Open Sans', sans-serif;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+}
+#headContainer{
+    background: #FCBA64;
+    padding:5px;
+}
+#headContainer li{
+    border-right:1px solid #FFE999;
+    font-size: 14px;
+    margin:8px;
+    padding:0 5px;
+}
+#navContainer{
+    background: white;
+    font-size:18px;
+    font-weight:500;
+    border-bottom: 1px solid #FCBA64;
+}
+#myNav li{
+    font-size: 17px;
+    font-weight: 500;
+    color: black;
+    margin:10px;
+}
+#myNav ul{
+    text-align: right;
+}
+
+.dropdown-menu{
+    display:none;
+
+}
+.dropdown:hover .dropdown-menu{
+    display: block;
+    border-bottom: 1px solid #DDDDDD;
+    border-left: 1px solid #FFBA62;
+    border-right: 1px solid #FFBA62;
+}
+#contact,.explore{
+    background-color: #7EA170;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    padding-left: 4px;
+    padding-right: 4px;
+    border-radius: 4px;
+}
+#header-img{
+    width:100%;
+    height:80vh;
+}
+#imgContainer h1{
+    top:40%;
+    left:25%;
+    color:white;
+     font-size: 44px;
+    font-weight:400;
+    line-height:48px;
+}
+.gradient-text{
+    background: linear-gradient(to right, #FF5200, #FFBA62);
+    background-clip: text;
+    color:transparent;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 30px;
+    font-weight:400;
+    line-height:36px;
+}
+#titleCoimbatore{
+    font-size: 30px;
+    font-weight:400;
+    line-height:36px;
+}
+#paraCoimbatore{
+    font-size: 24px;
+    font-weight:400;
+    line-height:30px;
+    margin-bottom: 40px;
+}
+#seniorCoimbatore{
+    font-size: 30px;
+    font-weight:400;
+    margin-bottom:40px;
+}
+#seniorPara{
+    font-size: 18px;
+    font-weight:400;
+    line-height:24px;
+    color:#505050;
+    margin-bottom:40px;
+    width:100%;
+}
+#aboutContainer{
+    background-color:#CAD5BF;
+}
+.facilityCard{
+    display:flex;
+    border:1px solid #ddd;
+    border-radius:8px;
+    overflow:hidden;
+    background:#fff;
+    height:230px;
+}
+
+.facilityCard img{
+    width:45%;
+    height:330px;
+    object-fit:cover;
+}
+
+.content{
+    width:55%;
+    padding:30px;
+}
+
+.content h3{
+    color:#444;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.content p{
+    color:#606060;;
+    font-size:17px;
+    font-weight:400;
+    line-height:22px;
+}
+
+
+.swiper-button-next,
+.swiper-button-prev{
+    width:30px;
+    height:30px;
+    background:#8fa66b;
+    color:#fff !important;
+    border-radius:0;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after{
+    font-size:14px !important;
+    font-weight:700;
+}
+.houseCard {
+    border:1px solid #ddd;
+    border-radius:8px;
+    overflow:hidden;
+    background:#fff;
+    height:100%;
+    margin-bottom:40px;
+}
+
+.houseCard img{
+    width:100%;
+    height:auto;
+}
+.houseCard h3{
+    color:#444;
+    font-size: 20px;
+    font-weight: 400;
+    text-align: left;
+    margin-left: 0px;
+    margin-bottom: 24px;
+}
+
+.houseCard p{
+    color:#606060;;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.houseCard h3,.houseCard p,.houseCard div{
+    padding:5px 25px;
+    margin:10px;
+}
+
+
+#videoContainer{
+    background: #FBEBD2;
+}
+#videoContainer .title-section h2 {
+    text-align: center;
+    font-size: 30px;
+}
+
+#videoContainer .title-section p {
+    font-size: 18px;
+    font-weight: 400;
+    line-height:24px;
+}
+.feedback-card{
+    padding:40px;
+    height:250px;
+}
+
+.feedback-card h3{
+    font-size:22px;
+    color:#444;
+    margin-bottom:20px;
+}
+
+.feedback-card p{
+    color:#666;
+    font-size:18px;
+    line-height:1.5;
+}
+.swiper-pagination{
+    margin-top:30px;
+    position: relative;
+}
+.feedbackSwiper .swiper-pagination-bullet{
+    width:12px;
+    height:12px;
+}
+.feedbackSwiper .swiper-pagination-bullet-active{
+    background:#89a36c;
+}
+#gymContainer .content-section p{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 24px;
+    color: #404040;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    margin-right: 20px;
+    position: relative;
+    padding-bottom: 20px;
+}
+.accordion-header{
+    border: 1px solid #FBEBD2;
+    padding: 0;
+    background: #FBEBD2;
+    border-radius: 5px;
+}
+
+footer{
+    background:#000;
+    color:#bdbdbd;
+    padding:20px 0 0 0;
+    font-family:'Open Sans',sans-serif;
+}
+
+#footerContainer{
+    max-width:1400px;
+}
+
+#footerContainer h3{
+    color:#fff;
+    font-size:20px;
+    font-weight:300;
+    margin-bottom:30px;
+}
+
+#footerContainer p{
+    color:#bdbdbd;
+    font-size:18px;
+    line-height:1.5;
+    margin-top:30px;
+}
+
+#footerContainer ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+#footerContainer ul li{
+    margin-bottom:12px;
+    color:#7EA170;
+    font-size:16px;
+}
+
+#footerContainer ul li a{
+    text-decoration:none;
+    color:#7EA170;
+}
+
+#footerContainer ul li a:hover{
+    color:white;
+}
+
+#footerContainer .bi{
+    color:#fff;
+    font-size:22px;
+    margin-right:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#footerContainer .bi:hover{
+    color:#FCBA64;
+}
+
+.copy-right-area{
+    background:#FCBA64;
+    margin-top:60px;
+    padding:10px 0;
+    color:#444;
+    font-size:16px;
+}
+
+
+#accordionContainer .accordion-item{
+    border:0;
+    margin-bottom:14px;
+    background:transparent;
+}
+
+#accordionContainer .accordion-button{
+    background:#FBEBD2;
+    color:#222;
+    font-size:18px;
+    font-weight:400;
+    padding:20px 24px;
+    border-radius:6px;
+    box-shadow:none;
+    border:none;
+}
+
+#accordionContainer .accordion-button:not(.collapsed){
+    background:#FDBA63;
+    color:#000;
+    box-shadow:none;
+}
+
+#accordionContainer .accordion-button:focus{
+    box-shadow:none;
+    border:none;
+}
+
+#accordionContainer .accordion-body{
+    font-size:18px;
+    line-height:1.7;
+    color:#555;
+    padding:25px 30px;
+}
+
+#accordionContainer .accordion-button::after{
+    background-image:none;
+    content:"+";
+    font-size:34px;
+    font-weight:700;
+    width:auto;
+    height:auto;
+    transform:none;
+    color:#000;
+}
+
+
+#accordionContainer .accordion-button:not(.collapsed)::after{
+    content:"−";
+    transform:none;
+} 
+#navContainer{
+    z-index:999;
+}
+.floating-icons{
+    position: fixed;
+    right:20px;
+    bottom:20px;
+    z-index:1000;
+    display: flex;
+    flex-direction: column;
+    gap:3px;
+}
+.floating-icons a{
+    width:60px;
+    height:60px;
+    font-size: 30px;
+    color:white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius:50%;
+}
+.whatsapp{
+    background: rgb(37, 211, 102);  
+}
+.message{
+    background: #ffa601;
+}
+#scrollTop{
+    position:fixed;
+    right:20px;
+    bottom:150px;
+    width: 44px;
+    height:44px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:#333;
+    border:1px solid black;
+    font-size:18px;
+    z-index:1000;
+    opacity:0;
+    visibility:hidden;
+    transition:.3s;
+}
+
+#scrollTop.show{
+    opacity:1;
+    visibility:visible;
+    animation:blink 1s infinite;
+}
+
+.active-menu{
+    color:#FF6B35 !important;
+}
+
+#formContainer{
+    background:#f5f5f5;
+    padding:40px;
+}
+
+#enquiryForm{
+    background:#fff;
+    border:1px solid #ddd;
+    width:100%;
+}
+
+.form-header{
+    background:#4d4d4d;
+    color:#fff;
+    padding:18px 30px;
+    font-size:24px;
+    font-weight:400;
+}
+
+.form-body{
+    padding:35px 45px;
+}
+
+#enquiryForm label{
+    font-size:14px;
+    font-weight:600;
+    color:#555;
+    margin-bottom:8px;
+}
+
+
+#enquiryForm input,
+#enquiryForm select,
+#enquiryForm textarea{
+    border:1px solid #ddd;
+    border-radius:0;
+    font-size:14px;
+    box-shadow:none;
+}
+
+#enquiryForm input,
+#enquiryForm select{
+    height:34px;
+}
+
+#enquiryForm textarea{
+    height:90px;
+    resize:none;
+}
+
+#submitBtn{
+    background:#2f9bf5;
+    color:#fff;
+    border:none;
+    border-radius:2px;
+    padding:7px 30px;
+}
+
+#submitBtn:hover{
+    background:#2388dc;
+}
+
+
+#enquiryForm .form-check{
+    display:flex;
+    align-items:flex-start;
+    gap:14px;
+    padding-left:0;
+    margin-bottom:30px;
+}
+
+#enquiryForm .form-check-input{
+    margin:4px 0 0 0;
+    width:16px;
+    height:16px;
+    border:1px solid #777;
+    border-radius:2px;
+    flex-shrink:0;
+}
+
+#enquiryForm .form-check-label{
+    margin:0;
+    font-size:14px;
+    font-weight:600;
+    color:#555;
+    line-height:1.5;
+}
+
+@media (max-width:768px){
+
+    #formContainer{
+        padding:20px;
+    }
+
+    .form-body{
+        padding:20px;
+    }
+
+}
+@keyframes blink{
+    0%,100%{
+        opacity:1;
+    }
+    50%{
+        opacity:.3;
+    }
+}
+@media(max-width:992px){
+    .facilityCard{
+        display: flex;
+        flex-direction: column;
+        width:100%;
+        height:auto;
+    }
+    .facilityCard img{
+        width:100%;
+        
+    }
+
+    .content{
+        width:100%;
+    }
+}
+@media (max-width: 767.98px) {
+    .navbar{
+        width:100%;
+    }
+}
